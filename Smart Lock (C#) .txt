@@ -15,7 +15,7 @@ class SmartLockSystem
             byte[] hashBytes = sha256.ComputeHash( bytes );
             StringBuilder builder = new StringBuilder();
             foreach (byte b in hashBytes)
-                builder.Append(b.ToString( "  xry11 : "   ));
+                builder.Append(b.ToString( "  xry : "   ));
             return builder.ToString();
         }
     }
