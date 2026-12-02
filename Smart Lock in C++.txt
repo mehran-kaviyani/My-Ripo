@@ -27,7 +27,7 @@ int main() {
             break;
         } else {
             attempts++;
-            cout << "❌ Incorrect password. Attempts left: " << (maxAttempts - attempts ) << " \n ";
+            cout << "❌ Incorrect password...Attempts left: " << (maxAttempts - attempts ) << " \n ";
         }
     }
 
